@@ -1,0 +1,184 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(to right, #00c6ff, #0072ff);
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+#app {
+  text-align: center;
+  width: 100%;
+  max-width: 600px;
+  padding: 20px;
+}
+
+h1 {
+  font-size: 2.5em;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.input-section {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 10px;
+}
+
+.input-section input {
+  padding: 10px;
+  border: none;
+  border-radius: 8px 0 0 8px;
+  outline: none;
+  width: 60%;
+}
+
+.input-section button {
+  padding: 10px 16px;
+  border: none;
+  background-color: #111;
+  color: #fff;
+  border-radius: 0 8px 8px 0;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.input-section button:hover {
+  background: linear-gradient(to right, orange, rgb(255, 196, 0));
+  color: rgb(0, 0, 0);
+}
+
+#datetime {
+  margin: 15px 0;
+  font-size: 1rem;
+}
+
+#taskList {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+}
+
+#taskList li {
+  margin: 10px auto;
+  padding: 10px;
+  background-color: rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#taskList li:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+  transition: background 0.3s ease;
+}
+
+#taskList li span {
+  flex: 1;
+  text-align: left;
+}
+
+#taskList li.completed span {
+  text-decoration: line-through;
+  color: #aaa;
+}
+
+.task-buttons button {
+  background: none;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+  margin-left: 10px;
+  font-size: 1.2rem;
+}
+
+.task-buttons button:hover {
+  color: orange;
+  transform: scale(1.2);
+}
+
+#toggleBtn {
+  background-color: rgb(255, 153, 0);
+  color: #000;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+#toggleBtn:hover {
+  background-color: #000;
+  color: #fff;
+  transform: scale(1.1);
+}
+#theme-switcher {
+  margin-bottom: 20px;
+}
+
+#theme-switcher button {
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  margin: 0 10px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+#theme-switcher button:hover {
+  transform: scale(1.2);
+}
+body.standard {
+  background: green
+ color: white;
+}
+
+body.light {
+  background: #ffecec;
+  color: #000;
+}
+
+body.light .input-section button {
+  background-color: #000;
+  color: #fff;
+}
+
+body.light #taskList li {
+  background-color: #3b3edd;
+  color: #ffffff;
+}
+
+body.light .task-buttons button {
+  color: #000;
+}
+
+
+body.dark {
+  background: linear-gradient(to right, #1a1a1a, #333333, grey);
+  color: #ffc0cb;
+}
+
+body.dark .input-section button {
+  background-color: #000;
+  color: #fcfcfc;
+}
+
+body.dark #taskList li {
+  background-color: rgba(255, 255, 255, 0.1);
+  color: #ffc0cb;
+}
+
+body.dark .task-buttons button {
+  color: #ffc0cb;
+}
+
